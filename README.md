@@ -1,5 +1,4 @@
 # ExpenseTracker
-# Expense Management API Interview Task
 
 ## Overview
 
